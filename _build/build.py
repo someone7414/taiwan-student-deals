@@ -27,7 +27,7 @@ SITE_ZH = "台灣學生優惠大全"
 SITE_EN = "Taiwan Student Discounts"
 
 # lucide line icons (ISC licence), 16px, stroke 1.5
-ICON = {k: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + v + '</svg>' for k, v in {'tech': '<path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/>', 'media': '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>', 'transport': '<path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/>', 'culture': '<path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/>', 'telecom': '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>', 'food': '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>', 'travel': '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>'}.items()}
+ICON = {k: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + v + '</svg>' for k, v in {'tech': '<path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/>', 'media': '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>', 'transport': '<path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/>', 'culture': '<path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/>', 'telecom': '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>', 'food': '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>', 'travel': '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>', 'learning': '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>', 'sports': '<path d="M14.4 14.4 9.6 9.6"/><path d="M18.657 21.485a2 2 0 1 1-2.829-2.828l-1.767 1.768a2 2 0 1 1-2.829-2.829l6.364-6.364a2 2 0 1 1 2.829 2.829l-1.768 1.767a2 2 0 1 1 2.828 2.829z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.404 12.768a2 2 0 1 1-2.829-2.829l1.768-1.767a2 2 0 1 1-2.828-2.829l2.828-2.828a2 2 0 1 1 2.829 2.828l1.767-1.768a2 2 0 1 1 2.829 2.829z"/>', 'gov': '<path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/>'}.items()}
 CHECK = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>'
 ARROW = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>'
 
@@ -37,14 +37,14 @@ CATS = [
      "學生免費或打折的軟體、AI 工具與電腦：GitHub、Google、Notion、Figma、Adobe、Apple 教育價等。",
      "Free and discounted software, AI tools and computers for students: GitHub, Google, Notion, Figma, Adobe, Apple education pricing and more."),
     ("media", "影音娛樂", "Music & video", ICON["media"],
-     "Spotify、YouTube Premium 學生方案與電影院學生優待票。",
-     "Student plans for Spotify and YouTube Premium, and student cinema tickets."),
+     "Spotify、Apple Music、KKBOX、YouTube Premium 學生方案與電影院學生票。",
+     "Student plans for Spotify, Apple Music, KKBOX and YouTube Premium, and student cinema tickets."),
     ("transport", "交通", "Transport", ICON["transport"],
      "高鐵、台鐵大學生優惠、學生悠遊卡與 TPASS 比較。",
      "THSR and TRA college fares, the student EasyCard, and how TPASS compares."),
     ("culture", "博物館與藝文", "Museums & culture", ICON["culture"],
-     "文化幣、運動幣，以及故宮、科博館、動物園等學生票價。",
-     "Culture Coins, Sports Coins, and student prices at museums and the zoo."),
+     "文化幣、運動幣、青年席位，以及全台博物館、美術館、動物園與觀景台的學生票價。",
+     "Culture Coins, Sports Coins, youth theatre seats, and student prices at museums, galleries, zoos and observatories across Taiwan."),
     ("telecom", "電信資費", "Mobile plans", ICON["telecom"],
      "學生與青年手機資費整理。",
      "Student and youth mobile plans."),
@@ -52,8 +52,17 @@ CATS = [
      "外送訂閱的學生方案與比較。",
      "Student food delivery subscriptions and how they compare."),
     ("travel", "旅遊", "Travel", ICON["travel"],
-     "ISIC 國際學生證、IYTC 與青年壯遊點。",
+     "ISIC 國際學生證、IYTC、青年壯遊點，以及森林遊樂區與樂園學生票。",
      "ISIC student card, IYTC and Youth Travel Spots."),
+    ("learning", "學習與職訓", "Learning & training", ICON["learning"],
+     "線上課程、雲端學習平台與政府職訓、見習計畫。",
+     "Online courses, cloud learning platforms, and government training and internships."),
+    ("sports", "運動健身", "Sports & fitness", ICON["sports"],
+     "運動中心、游泳池與滑冰場的學生票價。",
+     "Student prices at sports centres, pools and ice rinks."),
+    ("gov", "補助與學貸", "Grants & loans", ICON["gov"],
+     "助學金、租金補貼、就學貸款、學費分期與青年就業補助。",
+     "Financial aid, rent subsidies, student loans, tuition instalments and youth job grants."),
 ]
 CAT = {c[0]: c for c in CATS}
 
