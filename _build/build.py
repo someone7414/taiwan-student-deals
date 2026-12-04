@@ -26,27 +26,32 @@ CONFIG = {
 SITE_ZH = "台灣學生優惠大全"
 SITE_EN = "Taiwan Student Discounts"
 
+# lucide line icons (ISC licence), 16px, stroke 1.5
+ICON = {k: '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">' + v + '</svg>' for k, v in {'tech': '<path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/>', 'media': '<path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/>', 'transport': '<path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"/><path d="m9 15-1-1"/><path d="m15 15 1-1"/><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"/><path d="m8 19-2 3"/><path d="m16 19 2 3"/>', 'culture': '<path d="M10 18v-7"/><path d="M11.12 2.198a2 2 0 0 1 1.76.006l7.866 3.847c.476.233.31.949-.22.949H3.474c-.53 0-.695-.716-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/>', 'telecom': '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>', 'food': '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>', 'travel': '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>'}.items()}
+CHECK = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>'
+ARROW = '<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>'
+
 CATS = [
-    # slug, zh, en, emoji, intro zh, intro en
-    ("tech", "軟體與科技", "Software & tech", "💻",
+    # slug, zh, en, icon, intro zh, intro en
+    ("tech", "軟體與科技", "Software & tech", ICON["tech"],
      "學生免費或打折的軟體、AI 工具與電腦：GitHub、Google、Notion、Figma、Adobe、Apple 教育價等。",
      "Free and discounted software, AI tools and computers for students: GitHub, Google, Notion, Figma, Adobe, Apple education pricing and more."),
-    ("media", "影音娛樂", "Music & video", "🎧",
+    ("media", "影音娛樂", "Music & video", ICON["media"],
      "Spotify、YouTube Premium 學生方案與電影院學生優待票。",
      "Student plans for Spotify and YouTube Premium, and student cinema tickets."),
-    ("transport", "交通", "Transport", "🚆",
+    ("transport", "交通", "Transport", ICON["transport"],
      "高鐵、台鐵大學生優惠、學生悠遊卡與 TPASS 比較。",
      "THSR and TRA college fares, the student EasyCard, and how TPASS compares."),
-    ("culture", "博物館與藝文", "Museums & culture", "🏛️",
+    ("culture", "博物館與藝文", "Museums & culture", ICON["culture"],
      "文化幣、運動幣，以及故宮、科博館、動物園等學生票價。",
      "Culture Coins, Sports Coins, and student prices at museums and the zoo."),
-    ("telecom", "電信資費", "Mobile plans", "📱",
+    ("telecom", "電信資費", "Mobile plans", ICON["telecom"],
      "學生與青年手機資費整理。",
      "Student and youth mobile plans."),
-    ("food", "餐飲外送", "Food & delivery", "🍜",
+    ("food", "餐飲外送", "Food & delivery", ICON["food"],
      "外送訂閱的學生方案與比較。",
      "Student food delivery subscriptions and how they compare."),
-    ("travel", "旅遊", "Travel", "✈️",
+    ("travel", "旅遊", "Travel", ICON["travel"],
      "ISIC 國際學生證、IYTC 與青年壯遊點。",
      "ISIC student card, IYTC and Youth Travel Spots."),
 ]
@@ -73,20 +78,21 @@ def card(d):
     rel = "sponsored noopener" if d["aff"] else "noopener"
     search = " ".join([d["name_zh"], d["name_en"], d["desc_zh"], d["desc_en"], d["who_zh"], d["who_en"], cat[1], cat[2]]).lower()
     ends = d.get("ends", "")
-    badges = f'<span class="badge">{Z(e(d["offer_zh"]), e(d["offer_en"]))}</span>'
+    FREECLS = " free" if d["offer_en"] == "Free" else ""
+    badges = f'<span class="badge{FREECLS}">{Z(e(d["offer_zh"]), e(d["offer_en"]))}</span>'
     if d.get("free") and d["offer_en"] != "Free":
         badges += f'<span class="badge free">{Z("免費", "Free")}</span>'
     if ends:
         badges += f'<span class="badge ends" data-ends="{ends}">{Z("截止 " + ends, "Ends " + ends)}</span>'
     return f"""<article class="deal" id="{d["id"]}" data-cat="{d["cat"]}" data-free="{1 if d.get("free") else 0}" data-ends="{ends}" data-search="{e(search)}">
-  <div class="deal-top"><span class="deal-cat">{cat[3]} {Z(cat[1], cat[2])}</span><div class="badges">{badges}</div></div>
+  <div class="deal-top"><span class="deal-cat">{cat[3]}{Z(cat[1], cat[2])}</span><div class="badges">{badges}</div></div>
   <h3>{Z(e(d["name_zh"]), e(d["name_en"]))}</h3>
   {Z(e(d["desc_zh"]), e(d["desc_en"]), "p")}
   <p class="who"><strong>{Z("資格：", "Who: ")}</strong>{Z(e(d["who_zh"]), e(d["who_en"]))}</p>
   <div class="deal-links">
-    <a class="go" href="{e(link)}" rel="{rel}" target="_blank">{Z("前往官網 →", "Go to offer →")}</a>
+    <a class="go" href="{e(link)}" rel="{rel}" target="_blank">{Z("前往官網", "Go to offer")}{ARROW}</a>
     <a class="src" href="{e(d["source"])}" rel="noopener nofollow" target="_blank">{Z("資料來源", "Source")}</a>
-    <span class="checked">{Z("最後確認", "Last checked")} {d["checked"]}</span>
+    <span class="checked">{CHECK}{Z("確認於", "Checked")} {d["checked"]}</span>
   </div>
 </article>"""
 
@@ -98,8 +104,10 @@ FILTER_UI = """
   <div class="chips" role="group">
     {chips}
   </div>
-  <label class="toggle"><input type="checkbox" id="onlyFree"> {free_label}</label>
-  <p class="count" id="count" aria-live="polite"></p>
+  <div class="filter-row">
+    <label class="toggle"><input type="checkbox" id="onlyFree"> {free_label}</label>
+    <p class="count" id="count" aria-live="polite"></p>
+  </div>
 </div>
 """
 
@@ -108,7 +116,7 @@ def filters(show_cats):
     chips = ""
     if show_cats:
         chips = f'<button type="button" class="chip on" data-cat="">{Z("全部", "All")}</button>' + "".join(
-            f'<button type="button" class="chip" data-cat="{c[0]}">{c[3]} {Z(c[1], c[2])}</button>' for c in CATS)
+            f'<button type="button" class="chip" data-cat="{c[0]}">{c[3]}{Z(c[1], c[2])}</button>' for c in CATS)
     return FILTER_UI.format(search_label=Z("搜尋優惠", "Search deals"), chips=chips,
                             free_label=Z("只看免費", "Free only"))
 
@@ -210,7 +218,7 @@ page(
 def layout(p, prefix):
     is_home = p["slug"] == ""
     nav = "".join(
-        f'<a href="{prefix}{c[0]}/"{" aria-current=page" if c[0] == p["slug"] else ""}>{c[3]} {Z(c[1], c[2])}</a>'
+        f'<a href="{prefix}{c[0]}/"{" aria-current=page" if c[0] == p["slug"] else ""}>{c[3]}{Z(c[1], c[2])}</a>'
         for c in CATS
     )
     url = CONFIG["site_url"] + (p["slug"] + "/" if p["slug"] else "")
@@ -221,13 +229,13 @@ def layout(p, prefix):
     )
     bmc = (
         f'<script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" '
-        f'data-id="{CONFIG["bmc_id"]}" data-description="Support me on Buy me a coffee!" data-message="" '
+        f'data-id="{CONFIG["bmc_id"]}" data-description="Support this site on Buy Me a Coffee" data-message="" '
         f'data-color="#5F7FFF" data-position="Right" data-x_margin="18" data-y_margin="18"></script>'
         if CONFIG["bmc_id"] else ""
     )
     support = (
         f'<div class="card support">{Z("這份整理幫你省到錢了嗎？請我喝杯咖啡，支持我持續更新優惠。", "Did this list save you money? Buy me a coffee to keep it up to date.", "p")}'
-        f'<a class="bmc" href="https://www.buymeacoffee.com/{CONFIG["bmc_id"]}" rel="noopener" target="_blank">☕ Buy me a coffee</a></div>'
+        f'<a class="bmc" href="https://www.buymeacoffee.com/{CONFIG["bmc_id"]}" rel="noopener" target="_blank">Buy me a coffee</a></div>'
         if CONFIG["bmc_id"] else ""
     )
     ld = {
@@ -236,7 +244,7 @@ def layout(p, prefix):
         "name": p["title_zh"], "alternateName": p["title_en"],
         "url": url, "inLanguage": ["zh-TW", "en"], "description": p["desc_zh"],
     }
-    updated = (f'<p class="updated">{Z("資料最後確認：", "Last checked: ")}{LAST_CHECKED}</p>'
+    updated = (f'<p class="updated">{CHECK}{Z("資料最後確認", "Last checked")} {LAST_CHECKED}</p>'
                if p["kind"] in ("cat", "home") else "")
     return f"""<!DOCTYPE html>
 <html lang="zh-Hant-TW" data-lang="zh">
@@ -252,7 +260,7 @@ def layout(p, prefix):
 <meta property="og:description" content="{e(p["desc_zh"])}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎓</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22><rect fill=%22%236a3cf0%22 width=%2224%22 height=%2224%22 rx=%226%22/><g fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222%22 stroke-linecap=%22round%22><path d=%22M16.5 7.5l-9 9%22/><circle cx=%228%22 cy=%228%22 r=%221.75%22/><circle cx=%2216%22 cy=%2216%22 r=%221.75%22/></g></svg>">
 <link rel="stylesheet" href="{prefix}assets/style.css">
 <script src="{prefix}assets/site.js"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
@@ -260,7 +268,7 @@ def layout(p, prefix):
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="{prefix or './'}">🎓 {Z("台灣學生<span>優惠大全</span>", "Taiwan Student <span>Discounts</span>")}</a>
+  <a class="brand" href="{prefix or './'}"><svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="6"/><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M16.5 7.5l-9 9"/><circle cx="8" cy="8" r="1.75"/><circle cx="16" cy="16" r="1.75"/></g></svg>{Z("台灣學生<span>優惠大全</span>", "Taiwan Student <span>Discounts</span>")}</a>
   <button class="lang-toggle" type="button" aria-label="切換語言 Switch language"><span class="seg-zh">中</span><span class="seg-en">EN</span></button>
 </div></header>
 <div class="wrap">
