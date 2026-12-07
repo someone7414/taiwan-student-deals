@@ -30,7 +30,7 @@
     "who_en": "College/university students in Taiwan, verified by school email",
     "url": "https://gemini.google/tw/students?hl=zh-tw",
     "source": "https://blog.google/intl/zh-tw/products/explore-get-answers/back-to-school-2026/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "ends": "2026-12-31",
     "free": true,
     "aff": "",
@@ -49,7 +49,7 @@
     "who_en": "University students and educators using a school email (K-12 not eligible)",
     "url": "https://www.notion.com/help/notion-for-education",
     "source": "https://www.notion.com/help/notion-for-education",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": "Notion affiliate program exists: add tracked link here"
@@ -67,7 +67,7 @@
     "who_en": "Students and faculty",
     "url": "https://www.figma.com/education/students/",
     "source": "https://www.figma.com/education/students/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": "No affiliate program"
@@ -121,7 +121,7 @@
     "who_en": "Students and staff at eligible schools (school email)",
     "url": "https://products.office.com/zh-tw/student/office-in-education",
     "source": "https://www.microsoft.com/zh-tw/education/products/frequently-asked-questions",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": "No affiliate program"
@@ -139,7 +139,7 @@
     "who_en": "College students in Taiwan, admitted students, parents buying for them, and school staff; one MacBook and one iPad each",
     "url": "https://www.apple.com/tw-edu/store",
     "source": "https://www.bnext.com.tw/article/91675/2026-apple-back-to-school-taiwan-gift-card",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "Apple affiliate program (Partnerize): check Taiwan availability"
@@ -157,7 +157,7 @@
     "who_en": "Students 18+ at an accredited college or university",
     "url": "https://www.spotify.com/tw/premium/",
     "source": "https://www.onion-net.com.tw/news_detail/spotify-plan",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "No public affiliate program in Taiwan"
@@ -175,7 +175,7 @@
     "who_en": "Students at eligible higher-education institutions, verified yearly",
     "url": "https://support.google.com/youtube/answer/9169274?hl=zh-Hant",
     "source": "https://www.sogi.com.tw/articles/youtube/6268021",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "No affiliate program"
@@ -193,7 +193,7 @@
     "who_en": "Students with a student ID",
     "url": "https://www.vscinemas.com.tw/",
     "source": "https://www.money101.com.tw/blog/%e5%a8%81%e7%a7%80%e7%a5%a8%e5%83%b9-%e4%bf%a1%e7%94%a8%e5%8d%a1-%e5%84%aa%e6%83%a0",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -209,9 +209,9 @@
     "desc_en": "Designated trains offer college students 50%, 25% or 12% off, and extra half-price trains are often added around term start and holidays. Buy on the THSR website, the T-EX app, at convenience stores or at stations.",
     "who_zh": "大專院校學生；搭車須帶學生證正本（無當學期註冊章需另帶在學證明）",
     "who_en": "College students; carry your original student ID (plus proof of enrolment if it lacks this term's stamp)",
-    "url": "https://www.thsrc.com.tw/",
+    "url": "https://www.thsrc.com.tw/ArticleContent/530e869c-479d-441a-a4b4-61a8166827e9",
     "source": "https://www.cna.com.tw/news/ahel/202608050085.aspx",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -229,7 +229,7 @@
     "who_en": "Students at approved colleges and universities",
     "url": "https://www.railway.gov.tw/",
     "source": "https://www.storm.mg/lifestyle/11152405",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "ends": "2027-08-16",
     "free": false,
     "aff": "",
@@ -266,7 +266,7 @@
     "who_en": "Everyone",
     "url": "https://www.money101.com.tw/blog/%E5%8C%97%E6%8D%B7%E6%8D%B7%E9%81%8B-8-%E6%8A%98%E5%84%AA%E6%83%A0%E5%8F%96%E6%B6%88-%E5%B8%B8%E5%AE%A2%E6%96%B9%E6%A1%88%E6%90%AD%E8%B6%8A%E5%A4%9A%E7%9C%81%E8%B6%8A%E5%A4%9A",
     "source": "https://udn.com/news/story/7323/9510244",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -284,7 +284,7 @@
     "who_en": "2026: Taiwanese nationals born 1 Jan 2004 – 31 Dec 2013",
     "url": "https://www.cna.com.tw/news/acul/202512315002.aspx",
     "source": "https://www.cna.com.tw/news/acul/202512315002.aspx",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -296,13 +296,13 @@
     "name_en": "Sports Coin (NT$500)",
     "offer_zh": "抽籤 NT$500",
     "offer_en": "NT$500 by lottery",
-    "desc_zh": "16 歲以上國民可登記抽籤，中籤可在動滋網合作店家使用 NT$500（運動課程、看比賽、運動用品）。2026 年登記已結束，中籤者須在 2026/12/31 前用完；明年請留意 1 月登記。",
-    "desc_en": "Taiwanese citizens 16+ can enter a lottery for NT$500 to spend at partner stores on classes, matches and gear. 2026 registration has closed and winners must spend it by 31 Dec 2026; watch for next year's registration in January.",
+    "desc_zh": "16 歲以上國民可登記抽籤，中籤可在動滋網合作店家使用 NT$500（運動課程、看比賽、運動用品）。2026 年登記已結束，中籤者須在 2026/12/31 前用完；明年是否續辦請留意官方公告。",
+    "desc_en": "Taiwanese citizens 16+ can enter a lottery for NT$500 to spend at partner stores on classes, matches and gear. 2026 registration has closed and winners must spend it by 31 Dec 2026; watch the official site for any 2027 round.",
     "who_zh": "16 歲以上、設有戶籍的國民",
     "who_en": "Taiwanese citizens 16+ with household registration",
     "url": "https://500.gov.tw/",
     "source": "https://mrmad.com.tw/2026-sports-coin-registration",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "ends": "2026-12-31",
     "free": true,
     "aff": "",
@@ -321,7 +321,7 @@
     "who_en": "Students with ID, visitors under 18",
     "url": "https://www.npm.gov.tw/",
     "source": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0190007",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -339,7 +339,7 @@
     "who_en": "Everyone",
     "url": "https://www.nmns.edu.tw/",
     "source": "https://udn.com/news/story/6885/9330814",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "ends": "2026-12-31",
     "free": true,
     "aff": "",
@@ -358,7 +358,7 @@
     "who_en": "Eligible enrolled students (bring your ID)",
     "url": "https://www.zoo.gov.taipei/",
     "source": "https://www.businessweekly.com.tw/style/blog/3022060",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -376,7 +376,7 @@
     "who_en": "Aimed at young people and students; check eligibility in store",
     "url": "https://www.fetnet.net/",
     "source": "https://wantrich.chinatimes.com/news/20260831900310-420101",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -412,7 +412,7 @@
     "who_en": "Uber users who verify student status",
     "url": "https://www.uber.com/tw/zh-tw/uber-one/student",
     "source": "https://www.uber.com/tw/zh-tw/uber-one/student",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "Uber Eats referral / affiliate: add tracked link here"
@@ -430,7 +430,7 @@
     "who_en": "Everyone",
     "url": "https://www.sogi.com.tw/articles/foodpanda/6270113",
     "source": "https://www.sogi.com.tw/articles/foodpanda/6270113",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -448,7 +448,7 @@
     "who_en": "Full-time students aged 12+, from junior high to university",
     "url": "https://www.isic.com.tw/ch/cards-isic.html",
     "source": "https://www.isic.com.tw/ch/cards-isic.html",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "Ask ISIC Taiwan about a partner/referral link"
@@ -458,15 +458,15 @@
     "cat": "travel",
     "name_zh": "IYTC 國際青年證",
     "name_en": "IYTC International Youth Travel Card",
-    "offer_zh": "30 歲以下",
-    "offer_en": "Under 30",
+    "offer_zh": "30 歲（含）以下",
+    "offer_en": "30 or younger",
     "desc_zh": "剛畢業、不再是全職學生但未滿 30 歲，可改辦 IYTC 國際青年證，享部分青年旅遊優惠。",
     "desc_en": "If you are no longer a full-time student but are 30 or under, the IYTC gives you some of the same youth travel discounts.",
     "who_zh": "30 歲（含）以下的非學生青年",
     "who_en": "Non-students aged 30 or under",
     "url": "https://www.isic.org/?p=11192",
     "source": "https://www.isic.org/?p=11192",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -476,16 +476,16 @@
     "cat": "travel",
     "name_zh": "青年壯遊點",
     "name_en": "Youth Travel Spots",
-    "offer_zh": "免費活動",
-    "offer_en": "Free activities",
-    "desc_zh": "教育部青年發展署在全台設有約 100 個青年壯遊點，提供在地體驗與導覽活動，許多免費或低價，鼓勵 15–35 歲青年參加。",
-    "desc_en": "The Youth Development Administration runs about 100 Youth Travel Spots across Taiwan with local experiences and guided tours, many free or low-cost, for ages 15–35.",
+    "offer_zh": "青年優惠價",
+    "offer_en": "Youth prices",
+    "desc_zh": "教育部青年發展署在全台設有約 100 個青年壯遊點，提供在地體驗與導覽活動，15–35 歲可享青年優惠價（例：臺中舊城 2 小時導覽原價 NT$800，青年價 NT$650）。",
+    "desc_en": "The Youth Development Administration runs about 100 Youth Travel Spots across Taiwan with local experiences and guided tours, with youth prices for ages 15–35 (e.g. a 2-hour Taichung old town tour: NT$650 instead of NT$800).",
     "who_zh": "15–35 歲青年",
     "who_en": "Ages 15–35",
     "url": "https://youthtravel.tw/eventsContent.php?id=2986",
     "source": "https://money.udn.com/money/story/7307/9664458",
-    "checked": "2026-12-04",
-    "free": true,
+    "checked": "2026-12-07",
+    "free": false,
     "aff": "",
     "aff_note": ""
   },
@@ -520,7 +520,7 @@
     "who_en": "Students aged 16 or older enrolled in a formal educational institution",
     "url": "https://unity.com/products/unity-student",
     "source": "https://unity.com/products/unity-student",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -538,7 +538,7 @@
     "who_en": "Students and teachers",
     "url": "https://www.ableton.com/en/shop/education/",
     "source": "https://www.ableton.com/en/shop/education/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -574,7 +574,7 @@
     "who_en": "Learners aged 13+",
     "url": "https://aws.amazon.com/education/awseducate/",
     "source": "https://aws.amazon.com/education/awseducate/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -610,7 +610,7 @@
     "who_en": "Verified students",
     "url": "https://www.mongodb.com/students",
     "source": "https://www.mongodb.com/students",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -628,7 +628,7 @@
     "who_en": "University students",
     "url": "https://nc.me/",
     "source": "https://nc.me/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -646,7 +646,7 @@
     "who_en": "Students",
     "url": "https://www.overleaf.com/user/subscription/plans",
     "source": "https://www.overleaf.com/user/subscription/plans",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -664,7 +664,7 @@
     "who_en": "Students",
     "url": "https://www.wolframalpha.com/pro/pricing/students",
     "source": "https://www.wolframalpha.com/pro/pricing/students",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -682,7 +682,7 @@
     "who_en": "Students and teachers",
     "url": "https://www.sketch.com/education/",
     "source": "https://www.sketch.com/education/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -700,7 +700,7 @@
     "who_en": "Students enrolled in a certified in-person or online program",
     "url": "https://www.framer.com/students/",
     "source": "https://www.framer.com/students/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -718,7 +718,7 @@
     "who_en": "Students and teachers",
     "url": "https://miro.com/education-whiteboard/",
     "source": "https://miro.com/education-whiteboard/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -754,7 +754,7 @@
     "who_en": "Students and staff",
     "url": "https://www.parallels.com/landingpage/pd/education/",
     "source": "https://www.parallels.com/landingpage/pd/education/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -772,7 +772,7 @@
     "who_en": "College students and staff",
     "url": "https://mrmad.com.tw/pro-apps-bundle-for-education",
     "source": "https://mrmad.com.tw/pro-apps-bundle-for-education",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -790,7 +790,7 @@
     "who_en": "Students currently enrolled at, and staff currently employed by, public or private elementary, junior high, senior high, or higher education institutions in Taiwan",
     "url": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
     "source": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "",
@@ -809,7 +809,7 @@
     "who_en": "Students and school staff",
     "url": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
     "source": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "",
@@ -828,7 +828,7 @@
     "who_en": "Students and school staff currently enrolled or employed at public or private elementary, junior high, senior high, or post-secondary schools in Taiwan",
     "url": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
     "source": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "",
@@ -847,7 +847,7 @@
     "who_en": "Students and staff at the six specified universities",
     "url": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
     "source": "https://images.samsung.com/is/content/samsung/assets/tw/downloads/event-details/education-pricing--v261008.pdf",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "",
@@ -866,7 +866,7 @@
     "who_en": "Students",
     "url": "https://www.lenovo.com/tw/zh/d/deals/student/",
     "source": "https://www.lenovo.com/tw/zh/d/deals/student/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -884,7 +884,7 @@
     "who_en": "Students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -902,7 +902,7 @@
     "who_en": "Students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -920,7 +920,7 @@
     "who_en": "Students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -938,7 +938,7 @@
     "who_en": "Students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -956,7 +956,7 @@
     "who_en": "Not specified on the page",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -974,7 +974,7 @@
     "who_en": "Students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -992,7 +992,7 @@
     "who_en": "Those who sign up with a GitHub student account",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1010,7 +1010,7 @@
     "who_en": "Students",
     "url": "https://www.apple.com/tw/apple-music/",
     "source": "https://kikinote.net/162694",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1028,7 +1028,7 @@
     "who_en": "Students are advised to bring valid student ID when purchasing",
     "url": "https://www.showtimes.com.tw/",
     "source": "https://www.money101.com.tw/blog/全台秀泰影城票價-信用卡推薦-會員制度",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1064,7 +1064,7 @@
     "who_en": "Youth Card members",
     "url": "https://npac-weiwuying.org/ticketing-guide",
     "source": "https://npac-weiwuying.org/ticketing-guide",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1082,7 +1082,7 @@
     "who_en": "Eslite members paying with Culture Coins",
     "url": "https://www.eslite.com/",
     "source": "https://travel.yam.com/article/139526",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": "",
@@ -1101,7 +1101,7 @@
     "who_en": "Ages 7–22 (with valid ID showing a photo and date of birth); students at government-registered schools in Tainan (with valid student ID; some school types excluded)",
     "url": "https://www.chimeimuseum.org/",
     "source": "https://tw.trip.com/blog/chimei-museum/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1119,7 +1119,7 @@
     "who_en": "Students enrolled in domestic schools",
     "url": "https://www.ceramics.ntpc.gov.tw/",
     "source": "https://www.culture.ntpc.gov.tw/files/file_pool/1/0P157748436021459905/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8%E9%96%80%E7%A5%A8%E5%8F%8A%E5%A0%B4%E5%9C%B0%E4%BD%BF%E7%94%A8%E6%94%B6%E8%B2%BB%E6%A8%99%E6%BA%96V.pdf",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1137,7 +1137,7 @@
     "who_en": "Students and seniors aged 65 or older",
     "url": "https://www.juming.org.tw/",
     "source": "https://travel.yam.com/article/130700",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1155,7 +1155,7 @@
     "who_en": "Taiwanese students",
     "url": "https://www.taipei-101.com.tw/tw/observatory",
     "source": "https://vivianexplore.tw/taipei-101/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1173,7 +1173,7 @@
     "who_en": "Students aged 6+; university students with a valid student ID",
     "url": "https://www.nmmba.gov.tw/",
     "source": "https://supertaste.tvbs.com.tw/hot/355469",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1191,7 +1191,7 @@
     "who_en": "Students enrolled in domestic schools at any level, or holders of an International Student Identity Card",
     "url": "https://www.tam.gov.taipei/",
     "source": "https://www.laws.taipei.gov.tw/law/File/0000320812",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1209,7 +1209,7 @@
     "who_en": "Students aged 12+",
     "url": "https://www.tfam.museum/",
     "source": "https://www.laws.taipei.gov.tw/Law/File/0000305841",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1227,7 +1227,7 @@
     "who_en": "Students and teachers",
     "url": "https://www.nmp.gov.tw/",
     "source": "https://cpok.tw/69256",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": "",
@@ -1246,7 +1246,7 @@
     "who_en": "Students",
     "url": "https://www.postmuseum.tw/",
     "source": "https://cpok.tw/69256",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1264,7 +1264,7 @@
     "who_en": "Students",
     "url": "https://recreation.forest.gov.tw/",
     "source": "https://gofunit.com/%E5%A2%BE%E4%B8%81%E5%9C%8B%E5%AE%B6%E6%A3%AE%E6%9E%97%E9%81%8A%E6%A8%82%E5%8D%80/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1282,7 +1282,7 @@
     "who_en": "Students",
     "url": "https://recreation.forest.gov.tw/",
     "source": "https://tw.trip.com/blog/alishanticket/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1300,7 +1300,7 @@
     "who_en": "Students with ID",
     "url": "https://cpok.tw/70785",
     "source": "https://cpok.tw/70785",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1318,7 +1318,7 @@
     "who_en": "College students whose school has applied",
     "url": "https://udn.com/news/story/6928/9235105",
     "source": "https://udn.com/news/story/6928/9235105",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1336,7 +1336,7 @@
     "who_en": "Eligible college students aged 18 or older who rent away from home",
     "url": "https://news.tvbs.com.tw/life/4016915",
     "source": "https://news.tvbs.com.tw/life/4016915",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1354,7 +1354,7 @@
     "who_en": "College students under the income limit",
     "url": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
     "source": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1372,7 +1372,7 @@
     "who_en": "College students in financial need",
     "url": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
     "source": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1390,7 +1390,7 @@
     "who_en": "Low-income college students",
     "url": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
     "source": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1408,7 +1408,7 @@
     "who_en": "Students in disadvantaged situations who need period products",
     "url": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
     "source": "https://www.edu.tw/helpdreams/cp.aspx?n=294130B70B308624",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1426,7 +1426,7 @@
     "who_en": "Students who meet loan eligibility requirements",
     "url": "https://www.edu.tw/helpdreams/cp.aspx?n=D862A99E08414877",
     "source": "https://www.bnext.com.tw/article/91691/2026-student-loan-vs-credit-card-tuition",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1462,7 +1462,7 @@
     "who_en": "First-time job seekers aged 15–29 who are not in school and have been unemployed for 60 consecutive days",
     "url": "https://blog.104.com.tw/youth-first-job-seeking-employment-subsidies/",
     "source": "https://blog.104.com.tw/youth-first-job-seeking-employment-subsidies/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1480,7 +1480,7 @@
     "who_en": "Eligible young people",
     "url": "https://blog.104.com.tw/youth-first-job-seeking-employment-subsidies/",
     "source": "https://blog.104.com.tw/youth-first-job-seeking-employment-subsidies/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1498,7 +1498,7 @@
     "who_en": "Ages 15–29",
     "url": "https://blog.104.com.tw/youth-first-job-seeking-employment-subsidies/",
     "source": "https://blog.104.com.tw/youth-first-job-seeking-employment-subsidies/",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1516,7 +1516,7 @@
     "who_en": "Eligible young people",
     "url": "https://wantrich.chinatimes.com/news/20260608900655-420101",
     "source": "https://wantrich.chinatimes.com/news/20260608900655-420101",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1534,7 +1534,7 @@
     "who_en": "College students",
     "url": "https://www.cna.com.tw/news/ahel/202511100109.aspx",
     "source": "https://www.cna.com.tw/news/ahel/202511100109.aspx",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1552,7 +1552,7 @@
     "who_en": "Year 4–5 junior college students",
     "url": "https://news.pts.org.tw/article/712935",
     "source": "https://news.pts.org.tw/article/712935",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1570,7 +1570,7 @@
     "who_en": "Students aged 12+",
     "url": "https://www.nmns.edu.tw/",
     "source": "https://news.ltn.com.tw/news/life/breakingnews/5091397",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1588,7 +1588,7 @@
     "who_en": "Students",
     "url": "https://www.nstm.gov.tw/",
     "source": "https://news.ltn.com.tw/news/life/breakingnews/5091397",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1606,7 +1606,7 @@
     "who_en": "Students with ID",
     "url": "https://www.ntsec.gov.tw/",
     "source": "https://www.rootlaw.com.tw/Attach/L-Doc/A040080090006900-1140829-3000-001.pdf",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1624,7 +1624,7 @@
     "who_en": "Enrolled students",
     "url": "https://www.laws.taipei.gov.tw/Law/File/0000301637",
     "source": "https://www.laws.taipei.gov.tw/Law/File/0000301637",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1642,7 +1642,7 @@
     "who_en": "Students",
     "url": "https://www.kkbox.com/tw/tc/",
     "source": "https://www.ctee.com.tw/news/20251031701401-430503",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1660,7 +1660,7 @@
     "who_en": "Students aged 12+",
     "url": "https://www.housefeel.com.tw/article?id=13107",
     "source": "https://www.housefeel.com.tw/article?id=13107",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1678,7 +1678,7 @@
     "who_en": "Students aged 12+",
     "url": "https://www.housefeel.com.tw/article?id=13107",
     "source": "https://www.housefeel.com.tw/article?id=13107",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": false,
     "aff": "",
     "aff_note": ""
@@ -1714,7 +1714,7 @@
     "who_en": "Verified students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1732,7 +1732,7 @@
     "who_en": "Verified students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1750,7 +1750,7 @@
     "who_en": "Verified students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1768,7 +1768,7 @@
     "who_en": "Verified students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1786,7 +1786,7 @@
     "who_en": "Verified students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
@@ -1804,7 +1804,7 @@
     "who_en": "Students",
     "url": "https://education.github.com/pack",
     "source": "https://education.github.com/pack",
-    "checked": "2026-12-04",
+    "checked": "2026-12-07",
     "free": true,
     "aff": "",
     "aff_note": ""
